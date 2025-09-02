@@ -20,3 +20,10 @@ Route::get('/', function () {
 Route::get('/lista', function () {
     return view('lista');
 });
+Route::get('/comercio', function () {
+    return view('Ecommerce');
+});
+
+Route::get('/detalle', function () {
+    return view('detalle');
+});
