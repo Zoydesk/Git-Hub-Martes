@@ -16,3 +16,11 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', function () {
     return view('welcome');
 });
+
+Route::get('/comercio', function () {
+    return view('Ecommerce');
+});
+
+Route::get('/detalle', function () {
+    return view('detalle');
+});
